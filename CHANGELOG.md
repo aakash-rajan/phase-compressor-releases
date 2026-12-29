@@ -2,7 +2,7 @@
 
 [Listen in mono](https://seventhmay.com/audioplugins/phasecompressor/#listen) · [Release notes on the web](https://seventhmay.com/audioplugins/phasecompressor/changelog/)
 
-## 1.1.0 · Coming soon
+## 1.1.0 · 29 December 2026
 
 - Both editors show only the product name. The manufacturer in the plug-in browser remains Seventh May Softworks.
 - One offline licence covers Phase Compressor and Phase Compressor Live in AU and VST3.
@@ -11,6 +11,8 @@
 ## 1.0.0 · 29 December 2026
 
 First public Mac release. Added VST3 and Intel support, a shared signed installer, an interactive phase curve and numerical editing. Both editions remember a learned mic relationship in your session.
+
+The original installer has been retired. Existing installations keep working.
 
 [Original release notes](https://github.com/aakash-rajan/phase-compressor-releases/releases/tag/v1.0.0)
 
