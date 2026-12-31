@@ -1,6 +1,12 @@
 # Phase Compressor version history
 
-[Listen in mono](https://seventhmay.com/audioplugins/phasecompressor/#listen) · [Release notes on the web](https://seventhmay.com/audioplugins/phasecompressor/changelog/)
+[Listen in mono](https://seventhmaysoftworks.com/audioplugins/phasecompressor/#listen) · [Release notes on the web](https://seventhmaysoftworks.com/audioplugins/phasecompressor/changelog/)
+
+## [1.2.0](https://github.com/aakash-rajan/phase-compressor-releases/releases/tag/v1.2.0) · 31 December 2026
+
+- Added Windows x64 VST3 for Phase Compressor and Phase Compressor Live. The Windows MSI is unsigned. The Mac installer remains signed and notarized for Apple silicon and Intel.
+- One key now activates two computers across Mac and Windows. Both editions and formats share one activation per computer.
+- Activate online once, then work offline. Reinstalling on the same recognised computer reuses its activation. New keys require 1.2.0 or later.
 
 ## 1.1.0 · 29 December 2026
 

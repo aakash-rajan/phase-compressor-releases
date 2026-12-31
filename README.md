@@ -1,25 +1,38 @@
 # Phase Compressor
 
-**Seventh May Softworks** · Version 1.1.0 · macOS 14 or later · Apple silicon and Intel
+**Seventh May Softworks** · Version 1.2.0 · Mac and Windows
 
-[Buy Phase Compressor](https://seventhmaysoftworks.com/audioplugins/phasecompressor/) · [Version history](CHANGELOG.md) · [Installer for licence holders](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.1.0/Phase-Compressor-1.1.0-macOS.pkg) · [All releases](https://github.com/aakash-rajan/phase-compressor-releases/releases) · [SHA-256](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.1.0/Phase-Compressor-1.1.0-macOS.pkg.sha256)
+[Listen in mono](https://seventhmaysoftworks.com/audioplugins/phasecompressor/#listen) · [Version history](CHANGELOG.md) · [Release files and checksums](https://github.com/aakash-rajan/phase-compressor-releases/releases/tag/v1.2.0) · [Support](https://seventhmaysoftworks.com/support/)
 
 Phase Compressor listens for phase differences between the left and right channels. When a shared sound moves past the threshold, the plug-in rotates the two channels towards one another in the affected frequencies. It can also learn the phase relationship of a mic pair and work relative to that.
 
-![Phase Compressor 1.1.0 with the threshold at 90 degrees and 30 degrees of correction](https://seventhmaysoftworks.com/assets/phase-compressor-1.1.0.png)
+![Phase Compressor 1.2.0](https://seventhmaysoftworks.com/assets/phase-compressor-1.2.0.png)
+
+## Download
+
+| Platform | Plug-ins | Installer |
+| --- | --- | --- |
+| macOS 14 or later · Apple silicon and Intel | AU and VST3 | [Mac package](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.2.0/Phase-Compressor-1.2.0-macOS.pkg) · Signed and notarized |
+| Windows x64 · 64-bit VST3 host | VST3 | [Windows MSI](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.2.0/Phase-Compressor-1.2.0-Windows-x64.msi) · **Unsigned** |
+
+Both installers include Phase Compressor and Phase Compressor Live. Verify the [SHA-256](#verification) before installing, especially on Windows.
+
+## Get a licence
+
+**[Buy for ₹1,899](https://seventhmaysoftworks.com/checkout/?item=phase-compressor)** · Introductory price, normally ₹3,199. One purchase covers **two computers** in any Mac and Windows combination. Both editions and all formats on the same computer share an activation.
+
+Orders are available in India by UPI. We email a private invoice. Scan the Paytm QR, enter ₹1,899 in your UPI app and submit the 12-digit payment reference on your invoice. We check the credit manually, then email your key, both installer links and the paid PDF invoice. [Payment, delivery and refunds](https://seventhmaysoftworks.com/purchases/)
 
 ## Install and activate
 
-**[Buy a licence for ₹1,899](https://seventhmaysoftworks.com/checkout/?item=phase-compressor)** · Introductory price, normally ₹3,199. One purchase covers Phase Compressor and Phase Compressor Live in AU and VST3.
+Have your key and an internet connection ready before upgrading. The installer replaces the earlier plug-ins. Audio passes through unchanged until activation. New keys require 1.2.0 or later.
 
-Orders are available in India by UPI. We email a private invoice and check your payment manually. Your installer, key and receipt arrive by email after verification. [Delivery and refunds](https://seventhmaysoftworks.com/purchases/)
-
-You need a licence to use 1.1.0. If you use 1.0.0, wait until you have your key before upgrading. The new installer replaces both effects and correction stays off until activation.
-
-1. Quit your DAW. If you used the early per-user AU, move `~/Library/Audio/Plug-Ins/Components/PhaseCompressor.component` to a backup folder outside the plug-in folders. Finder’s **Go to Folder** accepts the path beginning with `~/Library`.
-2. Open **Phase-Compressor-1.1.0-macOS.pkg**. The signed and notarized installer adds both AU and VST3 for all users. macOS may ask for administrator approval.
+1. Quit your DAW. If you used the early per-user Mac AU, move `~/Library/Audio/Plug-Ins/Components/PhaseCompressor.component` to a backup folder outside the plug-in folders.
+2. Run the installer for your system. It may ask for administrator approval.
 3. Reopen your DAW and insert a stereo effect from **Seventh May Softworks**. In Logic, use Audio Units. In Live, rescan the system plug-in folders if needed.
-4. Copy your key and click **Paste licence key** in the editor. Keep it for reinstalls. The plug-ins work offline.
+4. Copy the entire key from your email and click **Paste licence key** in either editor. Activate once per computer, then work offline.
+
+Reinstalling on the same recognised computer uses its existing activation. If you replace a computer and reach the limit, [contact licence support](mailto:licenses@seventhmaysoftworks.com) with your invoice number. Keep your key private.
 
 | Effect | Use | Reported latency at 48 kHz |
 | --- | --- | --- |
@@ -38,30 +51,29 @@ Use **M/S** only for a raw Mid signal on the left and a raw Side signal on the r
 
 ## Controls
 
-- **Threshold** sets the phase difference allowed before correction. Drag the point on the curve to adjust it.
+- **Threshold** sets the phase difference allowed before correction. On Mac you can also drag the point on the curve.
 - **Ratio** determines how much of the excess angle remains. For a strong, coherent signal at 150° with a 90° threshold and 2:1 ratio, the maximum target shift is 30°.
 - **Attack** and **Release** set how quickly rotation builds and relaxes. **Range** caps the relative rotation across both channels.
 - **Band** limits correction to the selected frequencies. On a master, start with a small range and restrict it to the frequencies that need help.
 - **Delta** plays the difference from the latency-matched input. **Mono** folds the result down. Switch both off before printing or exporting.
 - **Power** bypasses correction while retaining latency and the selected input decoding. Check the correlation meters and trust your ears. Positive correlation alone does not guarantee a good stereo image.
 
-Drag a dial vertically, hold Shift for fine adjustment or click a number to type. Option-click or double-click a dial to reset. Use Tab, arrow keys and Return for keyboard entry.
+Drag a dial vertically. Hold Shift for fine adjustment. On Mac, click a number to type a value or Option-click a control to reset. On Windows, Ctrl-click to reset.
 
 ## Remove
 
-Quit your host and move the following two bundles out of the system folders, then rescan.
+Quit your host. On Windows, uninstall Phase Compressor from **Installed apps**. On Mac, move these two bundles out of the system folders, then rescan.
 
 - `/Library/Audio/Plug-Ins/Components/PhaseCompressor.component`
 - `/Library/Audio/Plug-Ins/VST3/Phase Compressor.vst3`
 
 ## Verification
 
-Apple notarization, Gatekeeper assessment, clean install and reinstall passed on Apple silicon and Intel macOS runners. Both Audio Units passed auval. The AU and VST3 bundles passed pluginval at strictness level 5. The installer includes the third-party SDK notices.
+The Mac package passed Apple notarization, Gatekeeper, clean installation and upgrade checks on Apple silicon and Intel. Both Audio Units passed auval. Both platforms passed plug-in validation with pluginval at strictness level 5. Windows checks included MSI installation, host tests and uninstall.
 
-SHA-256 for the installer
+Compare the SHA-256 of your installer with the value below. In the folder containing the installer, run `shasum -a 256 Phase-Compressor-1.2.0-macOS.pkg` in Mac Terminal or `Get-FileHash .\Phase-Compressor-1.2.0-Windows-x64.msi -Algorithm SHA256` in Windows PowerShell. If the values differ, stop and download again from this release.
 
-```
-1e6bd2004793fb6384872345503454e0cd5bda6b6cb129ebf695d926abfbdf6d
-```
+- [Mac SHA-256](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.2.0/Phase-Compressor-1.2.0-macOS.pkg.sha256) · `63595f6d372bba5bda33d29f842189aad02f1c9b8f52debe4df14104dc785d0b`
+- [Windows SHA-256](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.2.0/Phase-Compressor-1.2.0-Windows-x64.msi.sha256) · `916ac7c3de78a3b35b800cd7a63060215b7394398df84c1b7c1cf4d22fa8b7e9`
 
-This repository contains downloads and documentation. Choose the .pkg asset from the release page to install the plug-ins. [Product support](https://seventhmaysoftworks.com/support/)
+This repository hosts the installers and documentation. Choose the package for your platform from the release assets.
