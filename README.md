@@ -13,7 +13,7 @@ Phase Compressor listens for phase differences between the left and right channe
 | Platform | Plug-ins | Installer |
 | --- | --- | --- |
 | macOS 14 or later · Apple silicon and Intel | AU and VST3 | [Mac package](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.2.0/Phase-Compressor-1.2.0-macOS.pkg) · Signed and notarized |
-| Windows x64 · 64-bit VST3 host | VST3 | [Windows MSI](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.2.0/Phase-Compressor-1.2.0-Windows-x64.msi) · **Unsigned** |
+| Windows x64 · 64-bit VST3 host | VST3 | [Windows MSI](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.2.0/Phase-Compressor-1.2.0-Windows-x64.msi) |
 
 Both installers include Phase Compressor and Phase Compressor Live. Verify the [SHA-256](#verification) before installing, especially on Windows.
 
