@@ -2,15 +2,19 @@
 
 **Seventh May Softworks** · Version 1.1.0 · macOS 14 or later · Apple silicon and Intel
 
-[Pricing and release status](https://seventhmay.com/audioplugins/phasecompressor/) · [Version history](CHANGELOG.md) · [Installer for licence holders](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.1.0/Phase-Compressor-1.1.0-macOS.pkg) · [All releases](https://github.com/aakash-rajan/phase-compressor-releases/releases) · [SHA-256](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.1.0/Phase-Compressor-1.1.0-macOS.pkg.sha256)
+[Buy Phase Compressor](https://seventhmaysoftworks.com/audioplugins/phasecompressor/) · [Version history](CHANGELOG.md) · [Installer for licence holders](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.1.0/Phase-Compressor-1.1.0-macOS.pkg) · [All releases](https://github.com/aakash-rajan/phase-compressor-releases/releases) · [SHA-256](https://github.com/aakash-rajan/phase-compressor-releases/releases/download/v1.1.0/Phase-Compressor-1.1.0-macOS.pkg.sha256)
 
 Phase Compressor listens for phase differences between the left and right channels. When a shared sound moves past the threshold, the plug-in rotates the two channels towards one another in the affected frequencies. It can also learn the phase relationship of a mic pair and work relative to that.
 
-![Phase Compressor 1.1.0 with the threshold at 90 degrees and 30 degrees of correction](https://seventhmay.com/assets/phase-compressor-1.1.0.png)
+![Phase Compressor 1.1.0 with the threshold at 90 degrees and 30 degrees of correction](https://seventhmaysoftworks.com/assets/phase-compressor-1.1.0.png)
 
 ## Install and activate
 
-**Sales haven’t opened yet.** A licence is required. Please install 1.1.0 only if you already have a key. The introductory price will be ₹1,899. The regular price is ₹3,199. One licence covers both editions. If you use 1.0.0, wait until you have your key before upgrading. The new installer replaces both effects and correction stays off until activation.
+**[Buy a licence for ₹1,899](https://seventhmaysoftworks.com/checkout/?item=phase-compressor)** · Introductory price, normally ₹3,199. One purchase covers Phase Compressor and Phase Compressor Live in AU and VST3.
+
+Orders are available in India by UPI. We email a private invoice and check your payment manually. Your installer, key and receipt arrive by email after verification. [Delivery and refunds](https://seventhmaysoftworks.com/purchases/)
+
+You need a licence to use 1.1.0. If you use 1.0.0, wait until you have your key before upgrading. The new installer replaces both effects and correction stays off until activation.
 
 1. Quit your DAW. If you used the early per-user AU, move `~/Library/Audio/Plug-Ins/Components/PhaseCompressor.component` to a backup folder outside the plug-in folders. Finder’s **Go to Folder** accepts the path beginning with `~/Library`.
 2. Open **Phase-Compressor-1.1.0-macOS.pkg**. The signed and notarized installer adds both AU and VST3 for all users. macOS may ask for administrator approval.
@@ -60,4 +64,4 @@ SHA-256 for the installer
 1e6bd2004793fb6384872345503454e0cd5bda6b6cb129ebf695d926abfbdf6d
 ```
 
-This repository contains downloads and documentation. Choose the .pkg asset from the release page to install the plug-ins. [Product support](https://seventhmay.com/#contact)
+This repository contains downloads and documentation. Choose the .pkg asset from the release page to install the plug-ins. [Product support](https://seventhmaysoftworks.com/support/)
