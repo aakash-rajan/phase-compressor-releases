@@ -19,7 +19,7 @@ Both installers include Phase Compressor and Phase Compressor Live. Verify the [
 
 ## Get a licence
 
-**[Buy Phase Compressor](https://seventhmaysoftworks.com/checkout/?item=phase-compressor)** · Launch price ₹1,299 · Regular price ₹2,199
+**[Buy Phase Compressor](https://seventhmaysoftworks.com/checkout/?item=phase-compressor)** · Launch price ₹1,299 · Regular price ₹3,199
 
 One purchase covers **two computers** in any Mac and Windows combination. Both editions and all formats on the same computer share an activation.
 
