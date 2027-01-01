@@ -19,9 +19,11 @@ Both installers include Phase Compressor and Phase Compressor Live. Verify the [
 
 ## Get a licence
 
-**[Buy for ₹1,899](https://seventhmaysoftworks.com/checkout/?item=phase-compressor)** · Introductory price, normally ₹3,199. One purchase covers **two computers** in any Mac and Windows combination. Both editions and all formats on the same computer share an activation.
+**[Buy Phase Compressor](https://seventhmaysoftworks.com/checkout/?item=phase-compressor)** · Launch price ₹1,299 · Regular price ₹2,199
 
-Orders are available in India by UPI. We email a private invoice. Scan the Paytm QR, enter ₹1,899 in your UPI app and submit the 12-digit payment reference on your invoice. We check the credit manually, then email your key, both installer links and the paid PDF invoice. [Payment, delivery and refunds](https://seventhmaysoftworks.com/purchases/)
+One purchase covers **two computers** in any Mac and Windows combination. Both editions and all formats on the same computer share an activation.
+
+Pay in India by UPI, card or net banking through PayU. Once payment is confirmed, we email your activation key, both installer links and a PDF invoice. [Payment, delivery and refunds](https://seventhmaysoftworks.com/purchases/)
 
 ## Install and activate
 
